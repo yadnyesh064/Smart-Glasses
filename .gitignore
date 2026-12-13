@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+local.properties
+build/
+.gradle/
+.idea/
+*.keystore
