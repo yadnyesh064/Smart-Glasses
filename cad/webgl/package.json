@@ -1,0 +1,3 @@
+{ "name": "glasses-render", "private": true, "version": "1.0.0",
+  "description": "three.js scene used by tools/make_media.py to render the glasses",
+  "dependencies": { "three": "0.160.0" } }
