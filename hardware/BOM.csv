@@ -1,0 +1,13 @@
+part,qty,approx_inr,notes
+Seeed XIAO ESP32S3 Sense,1,1460-1850,Camera + PDM mic + microSD slot; camera sensor varies (OV2640/OV3660/OV5640)
+0.49 inch 64x32 I2C OLED (SSD1315),1,455-540,Waveshare-style module
+MAX98357A I2S amplifier breakout,1,200-500,Estimate
+Speaker 8 ohm small,1,100-300,Estimate
+LiPo 3.7V 500mAh with protection (502030 size = 5x20x30mm),1,250-450,Estimate
+microSD card up to 32GB,1,300-500,FAT32
+Beam-splitter plate ~12-13 mm square,1,300-1000,Estimate; or half-silvered glass cut to size
+Plano-convex lens 12 mm dia f=30-40 mm,1,200-500,Estimate
+Push button + slide switch + LED + 330 ohm,1,200,Estimate
+Capacitors 100uF + 0.1uF,2,20,Amp supply decoupling
+3D-printed parts (PLA/PETG; light trap in matte black),1,500-1000,Own printer or print service
+Optional carrier PCB small batch,1,1000,Not designed yet - netlist only

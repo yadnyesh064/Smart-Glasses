@@ -1,0 +1,17 @@
+net,xiao_pin,gpio,connects_to
+3V3,3V3,,OLED VCC
+GND,GND,,All grounds (OLED, amp, button, LED, battery -)
+SDA,D4,GPIO5,OLED SDA
+SCL,D5,GPIO6,OLED SCL
+I2S_BCLK,D0,GPIO1,MAX98357A BCLK
+I2S_LRC,D1,GPIO2,MAX98357A LRC
+I2S_DIN,D3,GPIO4,MAX98357A DIN
+REC_LED,D6,GPIO43,330 ohm resistor -> front LED -> GND
+BUTTON,D7,GPIO44,Push button to GND (internal pull-up)
+VBAT,BAT+ pad,,Slide switch -> LiPo + ; amp VIN on XIAO side of switch
+BAT-,BAT- pad,,LiPo -
+SPKR,,,Amp output + and - to speaker (neither side to GND)
+SD_CS,(onboard),GPIO21,Sense board microSD - leave free
+SD_SCK,D8,GPIO7,Sense board microSD - leave free
+SD_MISO,D9,GPIO8,Sense board microSD - leave free
+SD_MOSI,D10,GPIO9,Sense board microSD - leave free
